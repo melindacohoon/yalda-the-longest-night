@@ -1,33 +1,30 @@
-Yalda: The Longest Night
+# Yalda: The Longest Night
 
-An educational browser-based game exploring Iranian cultural traditions, storytelling, poetry, and the winter solstice.
+An interactive educational game celebrating Iranian cultural heritage through storytelling, poetry, and gameplay.
 
-Developed by Melinda Cohoon for Peyvand, an Iranian cultural nonprofit, with support from 4Culture.
+Developed by **Melinda Cohoon** for Peyvand, with support from 4Culture.
 
-Play the Game
+## Play the Game
 
-https://yaldagame.com/
+[Play Yalda: The Longest Night — Beta](https://yaldagame.com/)
 
-Currently available in beta.
+## Technical Overview
 
-Technical Overview
+- HTML5, JavaScript, CSS, and Phaser
+- 6,500+ lines of JavaScript across 15 source files
+- Three interactive levels
+- Narrative sequences and dialogue systems
+- Desktop and mobile controls
+- Audio and game progress management
 
-HTML5, JavaScript, CSS, and Phaser
+## Repository Scope
 
-Over 6,500 lines of JavaScript across 15 source files
+This repository showcases the game's source code.
+Visual and audio assets are excluded. The playable
+beta is available on the project's website.
 
-Multiple interactive levels and narrative sequences
+## Developer
 
-Desktop and mobile controls
+**Melinda Cohoon**
 
-Dialogue, audio, and game progress management
-
-Repository Scope
-
-This repository showcases the project's source code. Visual and audio assets are excluded from this repository. The complete playable experience is available through the website linked above.
-
-Developer
-
-Melinda Cohoon
-
-https://melindacohoon.com
+[Professional website](https://melindacohoon.com/)
