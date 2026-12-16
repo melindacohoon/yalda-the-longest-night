@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+
+    <meta
+      name="description"
+      content="Join Zahra and Amir on a magical adventure celebrating Persian culture and Shab-e Yalda."
+    />
+
+    <title>Yalda: The Longest Night</title>
+  </head>
+
+  <body>
+
+    <!-- INITIAL WEBSITE LOADING SCREEN -->
+    <div id="boot-loading-screen">
+      <div id="boot-loading-panel">
+
+        <div id="boot-pomegranate" aria-hidden="true"></div>
+
+        <h1>Yalda</h1>
+
+        <p id="boot-loading-text">
+          Preparing your adventure...
+        </p>
+
+        <p id="boot-loading-subtext">
+          Please wait while the game loads.
+        </p>
+
+      </div>
+    </div>
+
+    <!-- GAME CONTROLS -->
+    <div id="game-toolbar">
+
+      <button
+        id="mute-button"
+        type="button"
+        aria-label="Mute sound"
+        aria-pressed="false"
+      >
+        🔊 Sound On
+      </button>
+
+      <button
+        id="fullscreen-button"
+        type="button"
+        aria-label="Enter fullscreen"
+      >
+        ⛶ Fullscreen
+      </button>
+
+      <button
+        id="pause-button"
+        type="button"
+        aria-label="Pause game"
+        hidden
+      >
+        ⏸ Pause
+      </button>
+
+    </div>
+
+    <!-- PHASER GAME -->
+    <div id="app"></div>
+
+    <!-- MOBILE TOUCH CONTROLS -->
+    <div id="mobile-controls">
+
+      <div class="movement-controls">
+
+        <button
+          id="move-left"
+          type="button"
+          aria-label="Move left"
+        >
+          ◀
+        </button>
+
+        <button
+          id="move-right"
+          type="button"
+          aria-label="Move right"
+        >
+          ▶
+        </button>
+
+      </div>
+
+      <button
+        id="jump-button"
+        type="button"
+        aria-label="Jump"
+      >
+        ▲ JUMP
+      </button>
+
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+
+  </body>
+</html>
